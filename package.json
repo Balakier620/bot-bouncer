@@ -24,7 +24,7 @@
     "cron-parser": "^5.1.1",
     "date-fns": "^4.1.0",
     "json2md": "^2.0.3",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "markdown-escape": "^2.0.0",
     "pako": "^2.1.0",
     "pluralize": "^8.0.0",
